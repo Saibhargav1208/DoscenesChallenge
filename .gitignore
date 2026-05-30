@@ -1,0 +1,7 @@
+checkpoints/
+__pycache__/
+*.pyc
+*.pth
+logs_*.txt
+submission_*.csv
+.env
